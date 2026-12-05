@@ -6,152 +6,152 @@
 <link rel="stylesheet" href="assets/fonts/all.css">
 <style>
   @page { size: A4; margin: 0; }
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-  body {
-    width: 210mm; height: 297mm;
-    background: #F7F4EE; color: #12120F;
-    font-family: "Space Grotesk", Helvetica, Arial, sans-serif;
-    font-size: 9.6pt; line-height: 1.5;
-    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{background:#0B0A09}
+  body{
+    width:210mm;min-height:297mm;padding:17mm 15mm 13mm;
+    display:flex;flex-direction:column;
+    font-family:'Space Grotesk',Helvetica,Arial,sans-serif;
+    color:#F3EEE4;font-size:10.3pt;line-height:1.6;
+    -webkit-print-color-adjust:exact;print-color-adjust:exact;
   }
-  .page { padding: 14mm 15mm 12mm; height: 100%; display: flex; flex-direction: column; }
-  .top { display: flex; justify-content: space-between; align-items: flex-start; gap: 10mm; }
-  .name { font-family: "Instrument Serif", Georgia, serif; font-size: 40pt; line-height: .92; letter-spacing: -.02em; }
-  .role { font-family: "JetBrains Mono", monospace; font-size: 7.4pt; letter-spacing: .2em; color: #E8481F; margin-top: 3mm; }
-  .contact { font-family: "JetBrains Mono", monospace; font-size: 7.4pt; letter-spacing: .04em; color: #4A443B; margin-top: 3mm; line-height: 1.9; }
-  .photo { width: 27mm; height: 36mm; object-fit: cover; object-position: center top; border-radius: 3mm; border: 1px solid #E1D9CA; }
-  .rule { height: 1px; background: #E1D9CA; margin: 6mm 0 5mm; }
-  .cols { display: grid; grid-template-columns: 1.55fr 1fr; gap: 9mm; flex: 1; }
-  h2 {
-    font-family: "JetBrains Mono", monospace; font-weight: 400;
-    font-size: 7pt; letter-spacing: .2em; color: #6B6459;
-    padding-bottom: 1.6mm; border-bottom: 1px solid #E1D9CA; margin-bottom: 3mm;
-  }
-  .block + .block { margin-top: 6mm; }
-  p { color: #3A352E; }
-  .quote { font-family: "Instrument Serif", Georgia, serif; font-size: 12pt; line-height: 1.25; color: #12120F; border-left: 1.6pt solid #E8481F; padding-left: 4mm; margin-top: 4mm; }
-  .job { margin-bottom: 3.6mm; }
-  .job h3 { font-family: "Instrument Serif", Georgia, serif; font-weight: 400; font-size: 13pt; line-height: 1.1; }
-  .job .meta { font-family: "JetBrains Mono", monospace; font-size: 6.6pt; letter-spacing: .16em; color: #E8481F; margin: 1mm 0 1mm; }
-  .job p { font-size: 8.8pt; color: #4A443B; }
-  ul { list-style: none; }
-  li { padding: 1.5mm 0; border-top: 1px solid #E1D9CA; font-size: 8.8pt; color: #3A352E; }
-  li:first-child { border-top: none; }
-  .edu h3 { font-family: "Instrument Serif", Georgia, serif; font-weight: 400; font-size: 12pt; }
-  .edu p { font-size: 8.8pt; color: #4A443B; margin-top: 1mm; }
-  .foot {
-    display: flex; justify-content: space-between;
-    font-family: "JetBrains Mono", monospace; font-size: 6.4pt; letter-spacing: .16em; color: #6B6459;
-    border-top: 1px solid #E1D9CA; padding-top: 3mm; margin-top: 6mm;
-  }
+  .serif{font-family:'Instrument Serif',Georgia,serif}
+  .mono{font-family:'JetBrains Mono',ui-monospace,monospace;letter-spacing:.16em;text-transform:uppercase}
+
+  header{display:flex;justify-content:space-between;align-items:flex-end;gap:10mm;
+         padding-bottom:6mm;border-bottom:1px solid rgba(243,238,228,.22)}
+  h1{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:44pt;line-height:.92;letter-spacing:-.01em}
+  h1 span{color:#C8A96A}
+  .role{margin-top:3mm;font-size:8.4pt;color:#C8A96A}
+  .role i{font-style:normal;color:#5F574C}
+  .contact{text-align:right;font-size:8.2pt;line-height:1.9;color:#C9C1B4}
+  .contact a{color:#C9C1B4;text-decoration:none}
+  .contact .k{color:#948A7B;display:inline-block;min-width:16mm;text-align:right}
+
+  .cols{display:grid;grid-template-columns:1fr 58mm;gap:10mm;margin-top:7mm}
+  h2{font-size:7.6pt;color:#C8A96A;padding-bottom:2.4mm;border-bottom:1px solid rgba(243,238,228,.14);margin-bottom:3.4mm}
+
+  p.lead{font-size:10.9pt;line-height:1.6;color:#E4DCCF;margin-bottom:6mm}
+
+  .item{margin-bottom:6mm}
+  .item-top{display:flex;justify-content:space-between;align-items:baseline;gap:6mm}
+  .item h3{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:15.4pt;line-height:1.1}
+  .item .tag{font-size:7.2pt;color:#948A7B}
+  .item p{font-size:9.8pt;color:#C9C1B4;margin-top:1.2mm}
+  .item a{color:#C8A96A;text-decoration:none}
+
+  ul{list-style:none}
+  li{position:relative;padding-left:4mm;margin-bottom:2.2mm;color:#C9C1B4;font-size:9.7pt}
+  li::before{content:"";position:absolute;left:0;top:2.1mm;width:2mm;height:1px;background:#C8A96A}
+
+  .side-block{margin-bottom:7mm}
+  .side-block .row{margin-bottom:3mm}
+  .side-block .row b{display:block;font-weight:500;color:#F3EEE4;font-size:9pt}
+  .side-block .row span{color:#948A7B;font-size:8.4pt}
+  .chips{display:flex;flex-wrap:wrap;gap:1.6mm}
+  .chips span{border:1px solid rgba(243,238,228,.18);padding:.8mm 2.2mm;font-size:7.6pt;color:#C9C1B4}
+
+  footer{margin-top:auto;padding-top:4mm;border-top:1px solid rgba(243,238,228,.14);
+         display:flex;justify-content:space-between;font-size:7.4pt;color:#948A7B}
 </style>
 </head>
 <body>
-<div class="page">
 
-  <div class="top">
-    <div>
-      <div class="name">Seif<br>Eltanaihy</div>
-      <div class="role">FRONT-END DEVELOPER · CYBERSECURITY</div>
-      <div class="contact">
-        seifeltanaihy22@gmail.com<br>
-        github.com/seifeltanaihy<br>
-        Egypt · remote
-      </div>
-    </div>
-    <img class="photo" src="assets/photo.jpg" alt="Seif Eltanaihy">
+<header>
+  <div>
+    <h1>Seif <span>Eltanaihy</span></h1>
+    <p class="role mono">Front-End Developer <i>·</i> Cybersecurity Student</p>
   </div>
+  <div class="contact">
+    <div><span class="k">Email</span> seifeltanaihy22@gmail.com</div>
+    <div><span class="k">WhatsApp</span> +20 121 062 6692</div>
+    <div><span class="k">GitHub</span> github.com/seifeltanaihy</div>
+    <div><span class="k">Portfolio</span> seifeltanaihy.github.io/CV</div>
+  </div>
+</header>
 
-  <div class="rule"></div>
+<div class="cols">
 
-  <div class="cols">
+  <main>
+    <p class="lead">I build interfaces that load fast, read clearly, and feel right under the hand. Markup and CSS by hand, the smallest amount of JavaScript that makes a page work, and a security habit from the other side of the terminal.</p>
 
-    <div>
-      <div class="block">
-        <h2>PROFILE</h2>
-        <p>Front-end developer and cybersecurity student. I build the part of a product people actually touch: layout, type, states, motion and the last 10% that makes a screen feel finished. Markup and CSS by hand, the smallest amount of JavaScript that makes it work, and a security habit from the other side of the terminal.</p>
-        <div class="quote">Measure first, then type, then the least ornament that earns its place.</div>
+    <h2 class="mono">Selected work</h2>
+
+    <div class="item">
+      <div class="item-top">
+        <h3>Mostakbal Watan — course platform</h3>
+        <span class="tag mono">E-Learning UI</span>
       </div>
-
-      <div class="block">
-        <h2>SELECTED WORK</h2>
-
-        <div class="job">
-          <h3>AEGISPENTEST</h3>
-          <div class="meta">SECURITY UI</div>
-          <p>Dashboard for a web-security assessment tool: scans, findings and reports in one console.</p>
-        </div>
-
-        <div class="job">
-          <h3>IPS-by-ML</h3>
-          <div class="meta">SECURITY UI</div>
-          <p>Live monitoring console for an intrusion-prevention system.</p>
-        </div>
-
-        <div class="job">
-          <h3>UEBA-SIEM</h3>
-          <div class="meta">SECURITY UI</div>
-          <p>Incident console for an insider-threat tool: alerts, risk scores and an audit trail.</p>
-        </div>
-
-        <div class="job">
-          <h3>Mostakbal Watan</h3>
-          <div class="meta">E-LEARNING UI</div>
-          <p>Course catalogue, course pages and enrolment flow for a learning platform.</p>
-        </div>
-
-        <div class="job">
-          <h3>Taekwondo Academy</h3>
-          <div class="meta">PRODUCT UI</div>
-          <p>Academy management screens: athletes, belts, schedules and attendance.</p>
-        </div>
-
-        <div class="job">
-          <h3>Chatbot</h3>
-          <div class="meta">AI UI</div>
-          <p>Chat interface for a conversational assistant, built for long threads.</p>
-        </div>
-      </div>
+      <p>Landing page and sign-in screen for an Arabic RTL learning platform. A token-based CSS system built from scratch: spacing scale, colour themes, reusable components, and a layout that holds from 320px up.</p>
+      <p><a href="https://seifeltanaihy.github.io/mostakbal-watan-demo/">seifeltanaihy.github.io/mostakbal-watan-demo</a></p>
     </div>
 
-    <div>
-      <div class="block">
-        <h2>FRONT-END</h2>
-        <ul>
-          <li>Semantic HTML and CSS architecture</li>
-          <li>Grid and flexbox systems, 320px to 4K</li>
-          <li>JavaScript for interaction and state</li>
-          <li>Motion that explains the interface</li>
-          <li>Performance and image work</li>
-          <li>Accessibility and keyboard paths</li>
-        </ul>
+    <div class="item">
+      <div class="item-top">
+        <h3>Wedding invitation</h3>
+        <span class="tag mono">Web · UI</span>
       </div>
+      <p>One-page digital invitation: typographic layout, live countdown, RSVP, and motion kept to what explains the page. Designed mobile-first and tested down to small phone widths.</p>
+      <p><a href="https://seifeltanaihy.github.io/wedding-invitation-demo/">seifeltanaihy.github.io/wedding-invitation-demo</a></p>
+    </div>
 
-      <div class="block">
-        <h2>SECURITY &amp; TOOLS</h2>
-        <ul>
-          <li>Kali Linux and Ubuntu</li>
-          <li>Web application testing basics</li>
-          <li>Input handling, sessions, permissions</li>
-          <li>Git and GitHub</li>
-          <li>Figma to code</li>
-        </ul>
-      </div>
+    <h2 class="mono">How I work</h2>
+    <ul>
+      <li>Start from the layout and the reading order, then the type scale, then the ornament that earns its place.</li>
+      <li>Ship the smallest amount of JavaScript that makes the interaction honest; no dependency the page does not need.</li>
+      <li>Treat performance and access as design constraints, not a clean-up pass: right-sized images, visible focus, real semantics.</li>
+    </ul>
 
-      <div class="block edu">
-        <h2>EDUCATION</h2>
+    <h2 class="mono" style="margin-top:7mm">Education</h2>
+    <div class="item">
+      <div class="item-top">
         <h3>Delta University</h3>
-        <p>Cybersecurity track. Coursework in networks, systems and web security.</p>
+        <span class="tag mono">Cybersecurity track</span>
+      </div>
+      <p>Coursework in networks, systems and web security, alongside the front-end work above.</p>
+    </div>
+  </main>
+
+  <aside>
+    <div class="side-block">
+      <h2 class="mono">Front-end</h2>
+      <ul>
+        <li>Semantic HTML and CSS architecture</li>
+        <li>Grid and flexbox, 320px to 4K</li>
+        <li>JavaScript for interaction and state</li>
+        <li>Motion that explains the interface</li>
+        <li>Performance budgets, image work</li>
+        <li>Accessibility and keyboard paths</li>
+      </ul>
+    </div>
+
+    <div class="side-block">
+      <h2 class="mono">Security &amp; tools</h2>
+      <div class="chips">
+        <span>Kali Linux</span><span>Ubuntu</span><span>Git</span><span>Figma</span>
+        <span>Web app testing</span><span>Sessions &amp; permissions</span>
       </div>
     </div>
 
-  </div>
+    <div class="side-block">
+      <h2 class="mono">Languages</h2>
+      <div class="row"><b>Arabic</b><span>Native</span></div>
+      <div class="row"><b>English</b><span>Professional working</span></div>
+    </div>
 
-  <div class="foot">
-    <span>SEIF ELTANAIHY · 2026</span>
-    <span>PORTFOLIO: SEIFELTANAIHY.GITHUB.IO/CV</span>
-  </div>
+    <div class="side-block">
+      <h2 class="mono">Availability</h2>
+      <div class="row"><b>Open to work</b><span>Remote · contract · full-time</span></div>
+      <div class="row"><b>Based in</b><span>Egypt</span></div>
+    </div>
+  </aside>
 
 </div>
+
+<footer>
+  <span class="mono">Seif Eltanaihy — 2026</span>
+  <span class="mono">Interface work, hand-written</span>
+</footer>
+
 </body>
 </html>
