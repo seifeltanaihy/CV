@@ -9,7 +9,7 @@
   *{margin:0;padding:0;box-sizing:border-box}
   html,body{background:#0B0A09}
   body{
-    width:210mm;min-height:297mm;padding:17mm 15mm 13mm;
+    width:210mm;min-height:297mm;padding:14mm 14mm 11mm;
     display:flex;flex-direction:column;
     font-family:'Space Grotesk',Helvetica,Arial,sans-serif;
     color:#F3EEE4;font-size:10.3pt;line-height:1.6;
@@ -19,7 +19,7 @@
   .mono{font-family:'JetBrains Mono',ui-monospace,monospace;letter-spacing:.16em;text-transform:uppercase}
 
   header{display:flex;justify-content:space-between;align-items:flex-end;gap:10mm;
-         padding-bottom:6mm;border-bottom:1px solid rgba(243,238,228,.22)}
+         padding-bottom:5mm;border-bottom:1px solid rgba(243,238,228,.22)}
   h1{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:44pt;line-height:.92;letter-spacing:-.01em}
   h1 span{color:#C8A96A}
   .role{margin-top:3mm;font-size:8.4pt;color:#C8A96A}
@@ -28,12 +28,19 @@
   .contact a{color:#C9C1B4;text-decoration:none}
   .contact .k{color:#948A7B;display:inline-block;min-width:16mm;text-align:right}
 
-  .cols{display:grid;grid-template-columns:1fr 58mm;gap:10mm;margin-top:7mm}
+  .cols{display:grid;grid-template-columns:1fr 58mm;gap:9mm;margin-top:5mm}
   h2{font-size:7.6pt;color:#C8A96A;padding-bottom:2.4mm;border-bottom:1px solid rgba(243,238,228,.14);margin-bottom:3.4mm}
 
-  p.lead{font-size:10.9pt;line-height:1.6;color:#E4DCCF;margin-bottom:6mm}
+  p.lead{font-size:10.4pt;line-height:1.6;color:#E4DCCF;margin-bottom:6mm}
 
-  .item{margin-bottom:6mm}
+  .item{margin-bottom:4mm}
+  .mini-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 6mm}
+  .mini{margin-bottom:2.6mm}
+  .mini-top{display:flex;justify-content:space-between;align-items:baseline;gap:6mm}
+  .mini h3{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:11.6pt;line-height:1.1}
+  .mini .tag{font-size:6.8pt;color:#948A7B}
+  .mini p{font-size:8.4pt;color:#C9C1B4;margin-top:.6mm}
+  .mini a{color:#C8A96A;text-decoration:none}
   .item-top{display:flex;justify-content:space-between;align-items:baseline;gap:6mm}
   .item h3{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:15.4pt;line-height:1.1}
   .item .tag{font-size:7.2pt;color:#948A7B}
@@ -41,7 +48,7 @@
   .item a{color:#C8A96A;text-decoration:none}
 
   ul{list-style:none}
-  li{position:relative;padding-left:4mm;margin-bottom:2.2mm;color:#C9C1B4;font-size:9.7pt}
+  li{position:relative;padding-left:4mm;margin-bottom:1.6mm;color:#C9C1B4;font-size:9.7pt}
   li::before{content:"";position:absolute;left:0;top:2.1mm;width:2mm;height:1px;background:#C8A96A}
 
   .side-block{margin-bottom:7mm}
@@ -51,7 +58,7 @@
   .chips{display:flex;flex-wrap:wrap;gap:1.6mm}
   .chips span{border:1px solid rgba(243,238,228,.18);padding:.8mm 2.2mm;font-size:7.6pt;color:#C9C1B4}
 
-  footer{margin-top:auto;padding-top:4mm;border-top:1px solid rgba(243,238,228,.14);
+  footer{margin-top:auto;padding-top:3mm;border-top:1px solid rgba(243,238,228,.14);
          display:flex;justify-content:space-between;font-size:7.4pt;color:#948A7B}
 </style>
 </head>
@@ -77,22 +84,39 @@
 
     <h2 class="mono">Selected work</h2>
 
-    <div class="item">
-      <div class="item-top">
-        <h3>Mostakbal Watan — course platform</h3>
-        <span class="tag mono">E-Learning UI</span>
-      </div>
-      <p>Landing page and sign-in screen for an Arabic RTL learning platform. A token-based CSS system built from scratch: spacing scale, colour themes, reusable components, and a layout that holds from 320px up.</p>
-      <p><a href="https://seifeltanaihy.github.io/mostakbal-watan-demo/">seifeltanaihy.github.io/mostakbal-watan-demo</a></p>
+    <div class="mini-grid">
+    <div class="mini">
+      <div class="mini-top"><h3>AEGISPENTEST</h3><span class="tag mono">SECURITY UI</span></div>
+      <p>Dashboard for a web-security assessment tool: scans, findings and reports. <a href="https://seifeltanaihy.github.io/aegispentest-demo/">live demo</a></p>
     </div>
-
-    <div class="item">
-      <div class="item-top">
-        <h3>Wedding invitation</h3>
-        <span class="tag mono">Web · UI</span>
-      </div>
-      <p>One-page digital invitation: typographic layout, live countdown, RSVP, and motion kept to what explains the page. Designed mobile-first and tested down to small phone widths.</p>
-      <p><a href="https://seifeltanaihy.github.io/wedding-invitation-demo/">seifeltanaihy.github.io/wedding-invitation-demo</a></p>
+    <div class="mini">
+      <div class="mini-top"><h3>IPS-by-ML</h3><span class="tag mono">SECURITY UI</span></div>
+      <p>Live monitoring console for an intrusion-prevention project. <a href="https://seifeltanaihy.github.io/ips-by-ml-demo/">live demo</a></p>
+    </div>
+    <div class="mini">
+      <div class="mini-top"><h3>UEBA-SIEM</h3><span class="tag mono">SECURITY UI</span></div>
+      <p>Incident console for an insider-threat tool: alerts, risk scores, audit trail. <a href="https://seifeltanaihy.github.io/ueba-siem-demo/">live demo</a></p>
+    </div>
+    <div class="mini">
+      <div class="mini-top"><h3>Nursing Room</h3><span class="tag mono">PRODUCT UI</span></div>
+      <p>Owner, doctor, patient and admin screens for nursing rooms. <a href="https://seifeltanaihy.github.io/nursing-room-demo/">live demo</a></p>
+    </div>
+    <div class="mini">
+      <div class="mini-top"><h3>Taekwondo Academy</h3><span class="tag mono">PRODUCT UI</span></div>
+      <p>Students, belts, attendance and finance screens for an academy. Arabic RTL. <a href="https://seifeltanaihy.github.io/taekwondo-academy-demo/">live demo</a></p>
+    </div>
+    <div class="mini">
+      <div class="mini-top"><h3>Wedding Invitation</h3><span class="tag mono">WEB · UI</span></div>
+      <p>A one-page digital invitation: typography, live countdown and RSVP. <a href="https://seifeltanaihy.github.io/wedding-invitation-demo/">live demo</a></p>
+    </div>
+    <div class="mini">
+      <div class="mini-top"><h3>Chatbot</h3><span class="tag mono">AI UI</span></div>
+      <p>Chat interface for a conversational assistant, built for long threads. <a href="https://seifeltanaihy.github.io/chatbot-demo/">live demo</a></p>
+    </div>
+    <div class="mini">
+      <div class="mini-top"><h3>Mostakbal Watan</h3><span class="tag mono">E-LEARNING UI</span></div>
+      <p>Course platform landing page and sign-in screen. Arabic RTL, token-based CSS. <a href="https://seifeltanaihy.github.io/mostakbal-watan-demo/">live demo</a></p>
+    </div>
     </div>
 
     <h2 class="mono">How I work</h2>
