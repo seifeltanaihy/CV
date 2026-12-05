@@ -9,7 +9,7 @@
   *{margin:0;padding:0;box-sizing:border-box}
   html,body{background:#0B0A09}
   body{
-    width:210mm;min-height:297mm;padding:14mm 14mm 11mm;
+    width:210mm;min-height:297mm;padding:13mm 14mm 9mm;
     display:flex;flex-direction:column;
     font-family:'Space Grotesk',Helvetica,Arial,sans-serif;
     color:#F3EEE4;font-size:10.3pt;line-height:1.6;
@@ -55,8 +55,8 @@
   li{position:relative;padding-left:4mm;margin-bottom:1.6mm;color:#C9C1B4;font-size:9.7pt}
   li::before{content:"";position:absolute;left:0;top:2.1mm;width:2mm;height:1px;background:#C8A96A}
 
-  .side-block{margin-bottom:7mm}
-  .side-block .row{margin-bottom:3mm}
+  .side-block{margin-bottom:5mm}
+  .side-block .row{margin-bottom:2.4mm}
   .side-block .row b{display:block;font-weight:500;color:#F3EEE4;font-size:9pt}
   .side-block .row span{color:#948A7B;font-size:8.4pt}
   .chips{display:flex;flex-wrap:wrap;gap:1.6mm}
@@ -145,23 +145,27 @@
 
   <aside>
     <div class="side-block">
-      <h2 class="mono">Front-end</h2>
-      <ul>
-        <li>Semantic HTML and CSS architecture</li>
-        <li>Grid and flexbox, 320px to 4K</li>
-        <li>JavaScript for interaction and state</li>
-        <li>Motion that explains the interface</li>
-        <li>Performance budgets, image work</li>
+      <h2 class="mono">Front-end languages</h2>
+      <div class="row"><b>JavaScript</b><span>ES6+, DOM, events, fetch, JSON</span></div>
+      <div class="row"><b>HTML5</b><span>semantic structure, forms, a11y</span></div>
+      <div class="row"><b>CSS3</b><span>Grid, Flexbox, tokens, motion</span></div>
+      <div class="row"><b>JSON</b><span>data-driven screens</span></div>
+      <ul style="margin-top:2.4mm">
+        <li>Responsive layout, 320px to 4K</li>
+        <li>Canvas 2D charts, design tokens</li>
         <li>Accessibility and keyboard paths</li>
+        <li>Performance: WebP, minimal JS</li>
       </ul>
     </div>
 
     <div class="side-block">
-      <h2 class="mono">Security &amp; tools</h2>
-      <div class="chips">
-        <span>Kali Linux</span><span>Ubuntu</span><span>Git</span><span>Figma</span>
-        <span>Web app testing</span><span>Sessions &amp; permissions</span>
-      </div>
+      <h2 class="mono">Kali &amp; Ubuntu</h2>
+      <ul>
+        <li>Bash shell, Python 3 scripting</li>
+        <li>Nmap, Wireshark, Burp Suite</li>
+        <li>apt, systemd, SSH, permissions, cron</li>
+        <li>Git, GitHub, Pages deploys</li>
+      </ul>
     </div>
 
     <div class="side-block">
