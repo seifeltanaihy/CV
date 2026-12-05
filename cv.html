@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Seif Eltanaihy — CV</title>
+<link rel="stylesheet" href="assets/fonts/all.css">
+<style>
+  @page { size: A4; margin: 0; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    width: 210mm; height: 297mm;
+    background: #F7F4EE; color: #12120F;
+    font-family: "Space Grotesk", Helvetica, Arial, sans-serif;
+    font-size: 9.6pt; line-height: 1.5;
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  }
+  .page { padding: 14mm 15mm 12mm; height: 100%; display: flex; flex-direction: column; }
+  .top { display: flex; justify-content: space-between; align-items: flex-start; gap: 10mm; }
+  .name { font-family: "Instrument Serif", Georgia, serif; font-size: 40pt; line-height: .92; letter-spacing: -.02em; }
+  .role { font-family: "JetBrains Mono", monospace; font-size: 7.4pt; letter-spacing: .2em; color: #E8481F; margin-top: 3mm; }
+  .contact { font-family: "JetBrains Mono", monospace; font-size: 7.4pt; letter-spacing: .04em; color: #4A443B; margin-top: 3mm; line-height: 1.9; }
+  .photo { width: 27mm; height: 36mm; object-fit: cover; object-position: center top; border-radius: 3mm; border: 1px solid #E1D9CA; }
+  .rule { height: 1px; background: #E1D9CA; margin: 6mm 0 5mm; }
+  .cols { display: grid; grid-template-columns: 1.55fr 1fr; gap: 9mm; flex: 1; }
+  h2 {
+    font-family: "JetBrains Mono", monospace; font-weight: 400;
+    font-size: 7pt; letter-spacing: .2em; color: #6B6459;
+    padding-bottom: 1.6mm; border-bottom: 1px solid #E1D9CA; margin-bottom: 3mm;
+  }
+  .block + .block { margin-top: 6mm; }
+  p { color: #3A352E; }
+  .quote { font-family: "Instrument Serif", Georgia, serif; font-size: 12pt; line-height: 1.25; color: #12120F; border-left: 1.6pt solid #E8481F; padding-left: 4mm; margin-top: 4mm; }
+  .job { margin-bottom: 3.6mm; }
+  .job h3 { font-family: "Instrument Serif", Georgia, serif; font-weight: 400; font-size: 13pt; line-height: 1.1; }
+  .job .meta { font-family: "JetBrains Mono", monospace; font-size: 6.6pt; letter-spacing: .16em; color: #E8481F; margin: 1mm 0 1mm; }
+  .job p { font-size: 8.8pt; color: #4A443B; }
+  ul { list-style: none; }
+  li { padding: 1.5mm 0; border-top: 1px solid #E1D9CA; font-size: 8.8pt; color: #3A352E; }
+  li:first-child { border-top: none; }
+  .edu h3 { font-family: "Instrument Serif", Georgia, serif; font-weight: 400; font-size: 12pt; }
+  .edu p { font-size: 8.8pt; color: #4A443B; margin-top: 1mm; }
+  .foot {
+    display: flex; justify-content: space-between;
+    font-family: "JetBrains Mono", monospace; font-size: 6.4pt; letter-spacing: .16em; color: #6B6459;
+    border-top: 1px solid #E1D9CA; padding-top: 3mm; margin-top: 6mm;
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="top">
+    <div>
+      <div class="name">Seif<br>Eltanaihy</div>
+      <div class="role">FRONT-END DEVELOPER · CYBERSECURITY</div>
+      <div class="contact">
+        seifeltanaihy22@gmail.com<br>
+        github.com/seifeltanaihy<br>
+        Egypt · remote
+      </div>
+    </div>
+    <img class="photo" src="assets/photo.jpg" alt="Seif Eltanaihy">
+  </div>
+
+  <div class="rule"></div>
+
+  <div class="cols">
+
+    <div>
+      <div class="block">
+        <h2>PROFILE</h2>
+        <p>Front-end developer and cybersecurity student. I build the part of a product people actually touch: layout, type, states, motion and the last 10% that makes a screen feel finished. Markup and CSS by hand, the smallest amount of JavaScript that makes it work, and a security habit from the other side of the terminal.</p>
+        <div class="quote">Measure first, then type, then the least ornament that earns its place.</div>
+      </div>
+
+      <div class="block">
+        <h2>SELECTED WORK</h2>
+
+        <div class="job">
+          <h3>AEGISPENTEST</h3>
+          <div class="meta">SECURITY UI</div>
+          <p>Dashboard for a web-security assessment tool: scans, findings and reports in one console.</p>
+        </div>
+
+        <div class="job">
+          <h3>IPS-by-ML</h3>
+          <div class="meta">SECURITY UI</div>
+          <p>Live monitoring console for an intrusion-prevention system.</p>
+        </div>
+
+        <div class="job">
+          <h3>UEBA-SIEM</h3>
+          <div class="meta">SECURITY UI</div>
+          <p>Incident console for an insider-threat tool: alerts, risk scores and an audit trail.</p>
+        </div>
+
+        <div class="job">
+          <h3>Mostakbal Watan</h3>
+          <div class="meta">E-LEARNING UI</div>
+          <p>Course catalogue, course pages and enrolment flow for a learning platform.</p>
+        </div>
+
+        <div class="job">
+          <h3>Taekwondo Academy</h3>
+          <div class="meta">PRODUCT UI</div>
+          <p>Academy management screens: athletes, belts, schedules and attendance.</p>
+        </div>
+
+        <div class="job">
+          <h3>Chatbot</h3>
+          <div class="meta">AI UI</div>
+          <p>Chat interface for a conversational assistant, built for long threads.</p>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <div class="block">
+        <h2>FRONT-END</h2>
+        <ul>
+          <li>Semantic HTML and CSS architecture</li>
+          <li>Grid and flexbox systems, 320px to 4K</li>
+          <li>JavaScript for interaction and state</li>
+          <li>Motion that explains the interface</li>
+          <li>Performance and image work</li>
+          <li>Accessibility and keyboard paths</li>
+        </ul>
+      </div>
+
+      <div class="block">
+        <h2>SECURITY &amp; TOOLS</h2>
+        <ul>
+          <li>Kali Linux and Ubuntu</li>
+          <li>Web application testing basics</li>
+          <li>Input handling, sessions, permissions</li>
+          <li>Git and GitHub</li>
+          <li>Figma to code</li>
+        </ul>
+      </div>
+
+      <div class="block edu">
+        <h2>EDUCATION</h2>
+        <h3>Delta University</h3>
+        <p>Cybersecurity track. Coursework in networks, systems and web security.</p>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="foot">
+    <span>SEIF ELTANAIHY · 2026</span>
+    <span>PORTFOLIO: SEIFELTANAIHY.GITHUB.IO/CV</span>
+  </div>
+
+</div>
+</body>
+</html>
