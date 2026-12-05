@@ -19,8 +19,10 @@
   .mono{font-family:'JetBrains Mono',ui-monospace,monospace;letter-spacing:.16em;text-transform:uppercase}
 
   header{display:flex;justify-content:space-between;align-items:flex-end;gap:10mm;
-         padding-bottom:5mm;border-bottom:1px solid rgba(243,238,228,.22)}
-  h1{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:44pt;line-height:.92;letter-spacing:-.01em}
+         padding-bottom:4mm;border-bottom:1px solid rgba(243,238,228,.22)}
+  .idblock{display:flex;align-items:center;gap:6mm}
+  .portrait{width:21mm;height:26mm;object-fit:cover;object-position:center 18%;border-radius:11.5mm 11.5mm 2mm 2mm;border:1px solid rgba(200,169,106,.75)}
+  h1{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:37pt;line-height:.92;letter-spacing:-.01em}
   h1 span{color:#C8A96A}
   .role{margin-top:3mm;font-size:8.4pt;color:#C8A96A}
   .role i{font-style:normal;color:#5F574C}
@@ -28,14 +30,16 @@
   .contact a{color:#C9C1B4;text-decoration:none}
   .contact .k{color:#948A7B;display:inline-block;min-width:16mm;text-align:right}
 
-  .cols{display:grid;grid-template-columns:1fr 58mm;gap:9mm;margin-top:5mm}
+  .cols{display:grid;grid-template-columns:1fr 58mm;gap:9mm;margin-top:4mm}
   h2{font-size:7.6pt;color:#C8A96A;padding-bottom:2.4mm;border-bottom:1px solid rgba(243,238,228,.14);margin-bottom:3.4mm}
 
-  p.lead{font-size:10.4pt;line-height:1.6;color:#E4DCCF;margin-bottom:6mm}
+  p.lead{font-size:10pt;line-height:1.55;color:#E4DCCF;margin-bottom:4mm}
 
   .item{margin-bottom:4mm}
+  .cover-strip{display:grid;grid-template-columns:repeat(8,1fr);gap:1.4mm;margin-bottom:2.8mm}
+  .cover-strip img{width:100%;height:auto;border-radius:2mm;border:1px solid rgba(243,238,228,.14)}
   .mini-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 6mm}
-  .mini{margin-bottom:2.6mm}
+  .mini{margin-bottom:1.8mm}
   .mini-top{display:flex;justify-content:space-between;align-items:baseline;gap:6mm}
   .mini h3{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:11.6pt;line-height:1.1}
   .mini .tag{font-size:6.8pt;color:#948A7B}
@@ -65,9 +69,12 @@
 <body>
 
 <header>
-  <div>
+  <div class="idblock">
+    <img class="portrait" src="assets/photo.jpg" alt="Seif Eltanaihy">
+    <div>
     <h1>Seif <span>Eltanaihy</span></h1>
     <p class="role mono">Front-End Developer <i>·</i> Cybersecurity Student</p>
+    </div>
   </div>
   <div class="contact">
     <div><span class="k">Email</span> seifeltanaihy22@gmail.com</div>
@@ -84,6 +91,7 @@
 
     <h2 class="mono">Selected work</h2>
 
+    <div class="cover-strip"><img src="assets/work/01-cover.webp" alt="cover 01"><img src="assets/work/02-cover.webp" alt="cover 02"><img src="assets/work/03-cover.webp" alt="cover 03"><img src="assets/work/04-cover.webp" alt="cover 04"><img src="assets/work/05-cover.webp" alt="cover 05"><img src="assets/work/06-cover.webp" alt="cover 06"><img src="assets/work/07-cover.webp" alt="cover 07"><img src="assets/work/08-cover.webp" alt="cover 08"></div>
     <div class="mini-grid">
     <div class="mini">
       <div class="mini-top"><h3>AEGISPENTEST</h3><span class="tag mono">SECURITY UI</span></div>
